@@ -1,0 +1,27 @@
+{
+  "name": "pokeimpostor-backend",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/nachovaz/Pokeimpostor#readme",
+  "bugs": {
+    "url": "https://github.com/nachovaz/Pokeimpostor/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nachovaz/Pokeimpostor.git"
+  },
+  "license": "Apache-2.0",
+  "author": "nachovaz",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "socket.io": "^4.8.3"
+  }
+}
